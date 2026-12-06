@@ -1,0 +1,9 @@
+.tank-list {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.tank-list td {
+  padding: 4px 8px;
+  border-bottom: 1px solid #ddd;
+}
