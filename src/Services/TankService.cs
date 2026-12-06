@@ -56,7 +56,7 @@ namespace Sample.Services
         public decimal ConvertToUnit6(decimal litres)
         {
             // Placeholder conversion number 6, kept only to give the file some length.
-            return litres * 6.0m;
+            return Math.Round(litres * 6.0m, 2);
         }
 
         public decimal ConvertToUnit7(decimal litres)
@@ -101,7 +101,7 @@ namespace Sample.Services
             {
                 return "unknown";
             }
-            return tank.CapacityLitres.ToString("0.00") + " litres";
+            return tank.CapacityLitres.ToString("0.00") + " litres, last read " + (tank.LastReadingUtc?.ToString("u") ?? "never");
         }
     }
 }

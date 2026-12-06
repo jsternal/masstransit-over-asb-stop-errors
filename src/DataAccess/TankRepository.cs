@@ -1,3 +1,4 @@
+using System;
 using System.Data;
 using System.Data.SqlClient;
 using System.Threading.Tasks;
@@ -33,6 +34,7 @@ namespace Sample.DataAccess
                         SerialNumber = reader.GetString(1),
                         CapacityLitres = reader.GetDecimal(2),
                         SiteId = reader.GetInt32(3),
+                        LastReadingUtc = reader.IsDBNull(5) ? (DateTime?)null : reader.GetDateTime(5),
                     };
                 }
             }

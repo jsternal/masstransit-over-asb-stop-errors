@@ -39,3 +39,8 @@ MassTransit.AzureServiceBusTransport.Transport.Receiver Error: 0 : Exception rec
 
 
 This is console app reproduces the problem; just provide a valid ASB connection string in the app.config's `Microsoft.ServiceBus.ConnectionString` key.
+
+## gh-review test branches
+
+The `gh-review-test-base` and `gh-review-test` branches hold made-up code used to test a pull request
+review tool. They are unrelated to the MassTransit problem above.

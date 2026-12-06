@@ -13,5 +13,13 @@ namespace Sample.Tests
             var service = new TankService(null);
             Assert.ThrowsAsync<ArgumentOutOfRangeException>(() => service.GetTankAsync(0));
         }
+
+        [Test]
+        public void DescribeCapacity_SaysNeverWhenUnread()
+        {
+            var service = new TankService(null);
+            var text = service.DescribeCapacity(new Sample.DataAccess.TankRecord { CapacityLitres = 5m });
+            Assert.That(text, Does.EndWith("never"));
+        }
     }
 }
