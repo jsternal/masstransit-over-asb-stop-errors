@@ -8,7 +8,8 @@ BEGIN
             t.SerialNumber,
             t.CapacityLitres,
             t.SiteId,
-            t.CreatedUtc
+            t.CreatedUtc,
+            (SELECT MAX(r.TakenUtc) FROM dbo.TankReading r WHERE r.TankId = t.TankId) AS LastReadingUtc
     FROM    dbo.Tank t
     WHERE   t.TankId = @TankId;
 END

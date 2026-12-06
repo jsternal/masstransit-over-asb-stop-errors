@@ -25,6 +25,7 @@ namespace Sample.RestApi
                 TankId = tank.TankId,
                 SerialNumber = tank.SerialNumber,
                 CapacityLitres = tank.CapacityLitres,
+                LastReadingUtc = tank.LastReadingUtc,
             };
         }
     }

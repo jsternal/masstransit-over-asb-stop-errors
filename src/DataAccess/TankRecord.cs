@@ -1,3 +1,5 @@
+using System;
+
 namespace Sample.DataAccess
 {
     public class TankRecord
@@ -6,5 +8,6 @@ namespace Sample.DataAccess
         public string SerialNumber { get; set; }
         public decimal CapacityLitres { get; set; }
         public int SiteId { get; set; }
+        public DateTime? LastReadingUtc { get; set; }
     }
 }
